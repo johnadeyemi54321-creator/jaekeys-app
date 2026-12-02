@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Going back to All settings now returns you to the same spot you left, instead of the top. Simple new icons for Meet John and Message John.",
+  "notes": "Tip boxes keep their soft moving light. Pop-ups like Reset now slide down to close, which counts as Cancel. Settings rows lift as a whole when you press and hold.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 260
+  "build": 263
 }
