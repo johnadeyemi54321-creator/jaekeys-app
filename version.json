@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "A cleaner Settings footer in dark and light mode. The Skip animation button now shows an arrow, and it appears from your second opening of the app onward. Also in this update: smarter typing fixes and the welcome features glide back after you drag them.",
+  "notes": "Going back to All settings now returns you to the same spot you left, instead of the top. Simple new icons for Meet John and Message John.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 255
+  "build": 260
 }
