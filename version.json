@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Fast tapping, like deleting quickly, no longer changes how your keyboard looks. The keyboard also does less work while you delete fast.",
+  "notes": "On the welcome screen, press and hold the head to drag it. It floats above everything. A normal swipe still moves to the next slide.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 265
+  "build": 266
 }
