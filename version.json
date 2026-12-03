@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Tip boxes keep their soft moving light. Pop-ups like Reset now slide down to close, which counts as Cancel. Settings rows lift as a whole when you press and hold.",
+  "notes": "Fast tapping, like deleting quickly, no longer changes how your keyboard looks. The keyboard also does less work while you delete fast.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 263
+  "build": 265
 }
