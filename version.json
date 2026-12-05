@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Emoji from the tools panel now shows emoji search. A Done button saves what you type in Settings boxes, and typing there is smoother. Back now puts the keyboard away first. Cleaner privacy icons.",
+  "notes": "Screenshots now show on the keyboard right away. JaeKeys now shares simple anonymous stats (app version, phone model and country) so we can fix problems faster. Never what you type. You can turn it off in Settings.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 270
+  "build": 272
 }
