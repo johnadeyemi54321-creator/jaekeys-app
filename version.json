@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Fixed stray capitals like \"tge\" turning into \"The\" mid-sentence. Clearing your words now really clears them. All text boxes in Settings type smoothly, and pop-up buttons always respond. New: letter size, thickness and contrast sliders, emails remembered, tap a picture or colour again to remove it, livelier \"Every key different\" glow, and liquid ripples in Smooth mode.",
+  "notes": "Emoji from the tools panel now shows emoji search. A Done button saves what you type in Settings boxes, and typing there is smoother. Back now puts the keyboard away first. Cleaner privacy icons.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 268
+  "build": 270
 }
