@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "A calmer, slightly smaller look for the intro, home and pop-ups, and the intro pictures now fit properly. The keyboard now offers the joined word when two words belong together (up loaded → uploaded), and is smarter with laughs, stretched words, chat shorthand, Pidgin and Nigerian names.",
+  "notes": "The welcome features now drop in slowly and smoothly, one by one, with a soft bounce as they land.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 281
+  "build": 283
 }
