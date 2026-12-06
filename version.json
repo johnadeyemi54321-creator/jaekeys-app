@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Brighter rainbow on the light and dark wave, and a cleaner, slightly smaller layout with more breathing room.",
+  "notes": "The app is back to its full size. Only Settings is a little smaller and roomier. Typing in Settings boxes and pop-ups is smoother, and no pop-up appears over the keys while you type.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 279
+  "build": 280
 }
