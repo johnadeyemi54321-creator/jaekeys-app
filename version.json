@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "The app is back to its full size. Only Settings is a little smaller and roomier. Typing in Settings boxes and pop-ups is smoother, and no pop-up appears over the keys while you type.",
+  "notes": "A calmer, slightly smaller look for the intro, home and pop-ups, and the intro pictures now fit properly. The keyboard now offers the joined word when two words belong together (up loaded → uploaded), and is smarter with laughs, stretched words, chat shorthand, Pidgin and Nigerian names.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 280
+  "build": 281
 }
