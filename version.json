@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Typing in the app's own boxes is smooth again: your name, Join the JaeKeys family, Message John and Settings no longer freeze while you type.",
+  "notes": "Typing in the app's own boxes is fixed at the root: your name, Join the JaeKeys family, Message John and Settings now type smoothly.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 287
+  "build": 288
 }
