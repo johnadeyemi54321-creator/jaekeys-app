@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Smoother drag and drop on buttons, and the welcome screen settles cleanly.",
+  "notes": "Smarter autocorrect for everyday phrases typed together, and a cleaner welcome button.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 290
+  "build": 292
 }
