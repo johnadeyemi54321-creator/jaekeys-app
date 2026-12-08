@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Cleaner settings pages with the back arrow beside each title, and the soft light now glides on the WhatsApp buttons too.",
+  "notes": "Dark mode now reaches your phone's top and bottom bars, more buttons get the soft gliding light, and the keyboard tour can't be interrupted by mistake.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 296
+  "build": 297
 }
