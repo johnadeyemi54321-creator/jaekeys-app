@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Dark mode now reaches the phone's top and bottom bars, so the whole screen goes dark.",
+  "notes": "Cleaner settings pages with the back arrow beside each title, and the soft light now glides on the WhatsApp buttons too.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 294
+  "build": 296
 }
