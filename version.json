@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Your phone's top and bottom bars now match the app and keyboard in light mode too, light/dark saves by itself, and smoother settings titles.",
+  "notes": "Your phone's top and bottom bars now match every screen exactly, including the welcome slides and the light/dark ripple.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 298
+  "build": 299
 }
