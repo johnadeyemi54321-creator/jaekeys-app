@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "The app now flows right to the edges of your screen, under the time and the home bar, and Help & feedback is tidier.",
+  "notes": "Smoother, cleaner top and bottom edges, and neater Help & feedback.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 301
+  "build": 302
 }
