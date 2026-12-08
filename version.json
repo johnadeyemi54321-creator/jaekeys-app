@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Smarter autocorrect for everyday phrases typed together, and a cleaner welcome button.",
+  "notes": "A soft light now glides across the main buttons for a cleaner, more premium feel.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 292
+  "build": 293
 }
