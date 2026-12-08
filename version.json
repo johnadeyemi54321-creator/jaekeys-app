@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Smoother, cleaner top and bottom edges, and neater Help & feedback.",
+  "notes": "The top and bottom edges now keep up instantly as you scroll, swipe and switch light or dark.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 302
+  "build": 303
 }
