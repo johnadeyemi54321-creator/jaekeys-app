@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Rewrite and Translate on the SmartBar now open straight away, with a button to hide the bar. The cursor buttons respond at once, and Select all, Start and End cover the whole message. Your clipboard keeps copied text and screenshots in the right order, Back puts the keyboard away first, and the phone bars switch light and dark together.",
+  "notes": "Help & feedback has its rounded corners back, and the time and battery bar now changes light or dark together with the rest of the screen.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 306
+  "build": 307
 }
