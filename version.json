@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "A softer light/dark ripple, cleaner top edge on the welcome slides, and smaller tips.",
+  "notes": "The light/dark ripple now reaches the very top and bottom of your screen, true black edges on the welcome slides, and clearer update notes in dark mode.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 304
+  "build": 305
 }
