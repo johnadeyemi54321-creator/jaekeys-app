@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "The light/dark ripple now reaches the very top and bottom of your screen, true black edges on the welcome slides, and clearer update notes in dark mode.",
+  "notes": "Rewrite and Translate on the SmartBar now open straight away, with a button to hide the bar. The cursor buttons respond at once, and Select all, Start and End cover the whole message. Your clipboard keeps copied text and screenshots in the right order, Back puts the keyboard away first, and the phone bars switch light and dark together.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 305
+  "build": 306
 }
