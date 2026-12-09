@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Help & feedback has its rounded corners back, and the time and battery bar now changes light or dark together with the rest of the screen.",
+  "notes": "Autocorrect now fixes clear typos straight away (pressung becomes pressing, shiukdnrt becomes shouldn’t), and the suggestion bar always offers words, even for keys typed at random. The Back key on the language search page puts the keyboard away, then closes the page.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 307
+  "build": 309
 }
