@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Autocorrect now fixes clear typos straight away (pressung becomes pressing, shiukdnrt becomes shouldn’t), and the suggestion bar always offers words, even for keys typed at random. The Back key on the language search page puts the keyboard away, then closes the page.",
+  "notes": "The Restore backup sheet now springs up with the same soft bounce as the other pop-ups.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 309
+  "build": 313
 }
