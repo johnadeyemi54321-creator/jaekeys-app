@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "New: Voice notes. Tap the mic, talk, and watch your words appear. It works even with no internet. Offline voice now works with your accent and switches by itself when your data is off. Heartbeat can now glow softly behind the keys, like the greeting.",
+  "notes": "Voice notes now shows Online or Offline the moment your data changes, and adds full stops, question marks and apostrophes for you. If your phone can't do a voice language yet, JaeKeys tells you and switches to English in one tap. Heartbeat has a new Corner and back ripple, long option lists are neater, and the note from John is cleaner.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 316
+  "build": 317
 }
