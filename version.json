@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "The welcome tour now fits bigger phones better, with roomier demo cards and headings that stay on one line. Holding a key types its symbol in every box inside JaeKeys too, and activated users see a clean new card.",
+  "notes": "Smarter typing: about 35,000 more common misspellings are fixed for you, thousands more everyday words rank higher in suggestions, and there are many more next-word ideas. In Settings, Undo and Redo now bring back your keyboard picture too.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 322
+  "build": 324
 }
