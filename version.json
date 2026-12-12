@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Voice notes now shows Online or Offline the moment your data changes, and adds full stops, question marks and apostrophes for you. If your phone can't do a voice language yet, JaeKeys tells you and switches to English in one tap. Heartbeat has a new Corner and back ripple, long option lists are neater, and the note from John is cleaner.",
+  "notes": "The welcome tour now fits bigger phones better, with roomier demo cards and headings that stay on one line. Holding a key types its symbol in every box inside JaeKeys too, and activated users see a clean new card.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -133,7 +133,7 @@
       ],
       "link": "https://paystack.shop/pay/jaekeys"
     },
-    "whatsapp": "2349112501143",
+    "whatsapp": "2349138082521",
     "instagram": "https://www.instagram.com/jaekeys.app",
     "aiModel": "gemini-2.5-flash",
     "premium": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 317
+  "build": 322
 }
