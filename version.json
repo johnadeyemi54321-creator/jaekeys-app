@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Keys always show the JaeKeys font, even while your chosen font is loading. Jaesoft Support opens on your latest message and looks cleaner. The activation card can be picked up like other cards, and the welcome tour shows the real Google logo.",
+  "notes": "Smoother typing: the keyboard no longer freezes its keys and suggestions while you type. Real national flags with their full emblems in the country picker. A quicker, livelier note from John.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 326
+  "build": 329
 }
