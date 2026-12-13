@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Typing inside JaeKeys now feels like any other app: sentences start with a capital, the bar suggests your next word, and phone number boxes open the number pad. Reviews now show your country on a redesigned review card. Support pop-ups fit on one screen, and you can hold a message to copy or delete it.",
+  "notes": "Keys always show the JaeKeys font, even while your chosen font is loading. Jaesoft Support opens on your latest message and looks cleaner. The activation card can be picked up like other cards, and the welcome tour shows the real Google logo.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 325
+  "build": 326
 }
