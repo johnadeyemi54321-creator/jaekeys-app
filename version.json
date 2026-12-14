@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Screenshots and copies show on the keyboard straight away. Sending a review now shows each step as your card is made. A fresh look for the privacy page and the note from John.",
+  "notes": "Reviews send faster, and your review card shows the moment it is sent, perfectly sharp.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 331
+  "build": 334
 }
