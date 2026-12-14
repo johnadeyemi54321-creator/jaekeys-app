@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "A cleaner progress button when sending a review, and the typing box now counts characters as well as words.",
+  "notes": "Smoother progress button when sending a review.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 338
+  "build": 339
 }
