@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "A tidier privacy page, and reviews wait until they're really delivered.",
+  "notes": "The keyboard's clipboard now always offers whatever you copied or screenshotted last.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 341
+  "build": 343
 }
