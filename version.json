@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Smoother progress button when sending a review.",
+  "notes": "A tidier privacy page, and reviews wait until they're really delivered.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 339
+  "build": 341
 }
