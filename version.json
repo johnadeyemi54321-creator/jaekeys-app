@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Your # shortcuts now work straight away in every app, and you can rename or remove phone, email, address and bank. Heartbeat behind the keys now glows like the greeting. Pasting into boxes in the app works. Softer Bubblegum colours.",
+  "notes": "Heartbeat redone: Behind the keys now glows behind each key like the greeting, and On the keys fills each key cleanly, with no blur.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 349
+  "build": 350
 }
