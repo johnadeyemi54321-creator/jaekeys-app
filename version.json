@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Smoother keyboard when you switch apps quickly or edit a message. Clearer free activation steps.",
+  "notes": "Neater screenshot chip: the picture, words and paste button sit evenly. Plus everything from the last update.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 346
+  "build": 348
 }
