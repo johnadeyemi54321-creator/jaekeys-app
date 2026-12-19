@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Autocorrect: a slip inside a joined word is fixed properly (autcorrected becomes autocorrected), and a space slip into a letter too (reinstallednit becomes reinstalled it). Smaller download.",
+  "notes": "Autocorrect: a typo you make often (like oremium for premium) keeps getting fixed instead of being learned as a word. Slips inside joined words and space slips are fixed too. Works on every phone and Chromebook again.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 365
+  "build": 366
 }
