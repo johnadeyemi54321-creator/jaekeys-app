@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Backup now keeps everything: looks, templates, words, shortcuts, clips, typing stats, streaks and badges. Save a backup file to Google Drive to keep your photos and fonts too. Restoring a backup switches your keyboard to it straight away. Settings only asks you to save when you actually changed something.",
+  "notes": "Suggestions: while you type, word endings show next to the fix (blus gives blue, blush, blushing). Your saved looks now show a real picture of your keyboard in Templates. Template previews show each look's shapes and colours. Softer 3D key edges. Sharper keys. Choices with four options sit in a neat grid. Photo pickers can now take a photo with the camera. Touch glass, No Signal and Ink and Paper are calm, with no tap glow.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 358
+  "build": 362
 }
