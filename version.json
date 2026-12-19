@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "New: a clean setup screen to make JaeKeys your keyboard. New: handwriting, write with your finger or a pen. Floating keyboard: the resize corners show right after you move it. Switching to JaeKeys mid-sentence picks up the words already there.",
+  "notes": "Backup now keeps everything: looks, templates, words, shortcuts, clips, typing stats, streaks and badges. Save a backup file to Google Drive to keep your photos and fonts too. Restoring a backup switches your keyboard to it straight away. Settings only asks you to save when you actually changed something.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 354
+  "build": 357
 }
