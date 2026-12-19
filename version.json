@@ -8,7 +8,7 @@
     "brandLabel": "Visit Jaesoft",
     "support": "",
     "review": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest",
-    "download": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
+    "download": "https://bit.ly/JaeKeysApp",
     "pay": {
       "accounts": [
         {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 357
+  "build": 358
 }
