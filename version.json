@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Heartbeat redone: Behind the keys now glows behind each key like the greeting, and On the keys fills each key cleanly, with no blur.",
+  "notes": "New: a clean setup screen to make JaeKeys your keyboard. New: handwriting, write with your finger or a pen. Floating keyboard: the resize corners show right after you move it. Switching to JaeKeys mid-sentence picks up the words already there.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 350
+  "build": 354
 }
