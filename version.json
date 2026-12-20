@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Fixed: opening the clipboard, search, settings or tools right after the keyboard appears no longer jumps back to the letters. Smoother typing with less background work. 3D keys in the bottom row are no longer cut off.",
+  "notes": "Keys are back to full sharpness. Opening the clipboard, search, settings or tools right after the keyboard appears no longer jumps back to the letters. 3D keys in the bottom row are no longer cut off.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 370
+  "build": 371
 }
