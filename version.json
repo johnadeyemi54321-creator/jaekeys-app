@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Camera templates now have their own Camera section and open with a smooth lens animation. Keys stay at full sharpness.",
+  "notes": "Pop-ups keep their smooth rounded corners.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 372
+  "build": 377
 }
