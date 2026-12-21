@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Pop-ups keep their smooth rounded corners.",
+  "notes": "Smoother ripples while typing fast, glass keys start with plain taps, a cleaner Speed test and a livelier camera opening.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 377
+  "build": 378
 }
