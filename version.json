@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Leaderboard fixed, clearer country picker, and the earlier Speed test and template fixes.",
+  "notes": "Speed test back to its original look with neater text, intro replay fixed.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 385
+  "build": 387
 }
