@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Smoother ripples while typing fast, glass keys start with plain taps, a cleaner Speed test and a livelier camera opening.",
+  "notes": "Challenge a friend with a code, cleaner speed cards, a live leaderboard and smoother typing.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -144,5 +144,5 @@
       "wa": ""
     }
   },
-  "build": 378
+  "build": 383
 }
