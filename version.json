@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Seven new looks, including leather, denim and a brighter Glass Hearts. Real keys now have their own group, the dark Typewriter is pure white, and Blend follows the app you are in.",
+  "notes": "Blend is now real glass that takes on the app you are in, or your own wallpaper. The speed test has its own simple keypad, and every template looks cleaner inside.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -145,5 +145,5 @@
     },
     "invite": "dm"
   },
-  "build": 418
+  "build": 419
 }
