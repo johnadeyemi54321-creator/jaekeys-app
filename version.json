@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Blend is now real glass that takes on the app you are in, or your own wallpaper. The speed test has its own simple keypad, and every template looks cleaner inside.",
+  "notes": "Liquid Glass is now easy to read on any picture. The welcome screens, speed test and leaderboard look calmer and more balanced.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -145,5 +145,5 @@
     },
     "invite": "dm"
   },
-  "build": 419
+  "build": 420
 }
