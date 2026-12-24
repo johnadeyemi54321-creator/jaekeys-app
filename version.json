@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "notes": "Speed test back to its original look with neater text, intro replay fixed.",
+  "notes": "Seven new looks, including leather, denim and a brighter Glass Hearts. Real keys now have their own group, the dark Typewriter is pure white, and Blend follows the app you are in.",
   "apk": "https://github.com/johnadeyemi54321-creator/jaekeys-app/releases/latest/download/JaeKeys.apk",
   "force": false,
   "links": {
@@ -142,7 +142,8 @@
       "api": "https://jaekeys-premium.netlify.app/api",
       "note": "",
       "wa": ""
-    }
+    },
+    "invite": "dm"
   },
-  "build": 387
+  "build": 418
 }
